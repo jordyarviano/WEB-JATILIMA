@@ -1,0 +1,8 @@
+PASS: 7 audit Pemesanan Kasir dan Notifikasi v2.5
+01. Order, detail, total, dan stok tersimpan atomik
+02. Pesanan masuk antrean dapur
+03. Notifikasi role-based kasir, dapur, dan pemilik dibuat
+04. Klik ganda/idempotensi tidak menggandakan order, stok, atau notifikasi
+05. Read_at, badge, dan notifikasi perubahan status persisten
+06. Validasi Dine In, Takeaway, stok gagal, dan rollback lulus
+07. UI desktop/mobile, loading guard, modal sukses, notification center, mark all, dan console lulus

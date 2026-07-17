@@ -1,0 +1,14 @@
+PASS: final system audit v2.7
+01. Schema v6, foreign key, index, trigger, integrity, dan migration lulus
+02. Login tiga role, kredensial salah, dan field kosong lulus
+03. Health check database nyata dan JSON response lulus
+04. QRIS wajib dikonfirmasi eksplisit dan tidak mengubah database saat belum dikonfirmasi
+05. Order, item, payment, queue, notification, audit log, dan stok tersimpan atomik
+06. Idempotensi mencegah order dan data turunan ganda
+07. Takeaway tunai, kembalian, meja kosong, dan pembayaran kurang lulus
+08. Stok tidak cukup ditolak tanpa data parsial atau stok negatif
+09. Forced failure membatalkan order, item, payment, queue, notification, dan stok
+10. Queue lifecycle, notification read_at, badge, dan isolasi pengguna lulus
+11. Laporan aktual, filter tanggal, dan authorization backend lulus
+12. Sembilan viewport, seluruh modul, console, network, QRIS UI, dan E2E tiga role lulus
+13. Restart aplikasi mempertahankan order, payment, queue, notification, dan stok

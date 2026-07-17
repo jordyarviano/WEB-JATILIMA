@@ -1,0 +1,1 @@
+PASS: live UI/API integration, order=JL-260716-048, screenshots=20, assets={'/styles.css': (200, 'text/css; charset=utf-8'), '/app.js': (200, 'text/javascript; charset=utf-8')}, favicon=200

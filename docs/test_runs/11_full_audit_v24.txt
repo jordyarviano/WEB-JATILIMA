@@ -1,0 +1,70 @@
+=== Python compile ===
+PASS
+=== JavaScript syntax ===
+PASS
+=== API/database regression ===
+PASS: 16 kelompok pengujian
+01. Upgrade skema legacy tanpa menghapus data
+02. Migration database dan indeks idempotensi
+03. Health check dan security headers
+04. Login gagal dan sesi tanpa autentikasi
+05. Login tiga peran
+06. Kedaluwarsa sesi dan pembersihan token
+07. Hak akses owner, kasir, dan dapur
+08. CRUD menu dan validasi input
+09. Idempotensi pesanan dan pencegahan double submission
+10. Notifikasi read_at, read all, badge count, dan isolasi pengguna
+11. Pemesanan, pengurangan stok, dan transisi dapur
+12. Pembatalan pesanan dan pemulihan stok
+13. Laporan, rentang tanggal, dan ekspor CSV
+14. Proteksi traversal file dan CSP
+15. Logout dan invalidasi sesi
+16. Persistensi pesanan dan status notifikasi setelah server dimulai ulang
+=== Static assets ===
+PASS: static assets {'/': {'status': 200, 'content_type': 'text/html; charset=utf-8', 'bytes': 7193}, '/styles.css': {'status': 200, 'content_type': 'text/css; charset=utf-8', 'bytes': 50693}, '/app.js': {'status': 200, 'content_type': 'text/javascript; charset=utf-8', 'bytes': 79388}, '/favicon.ico': {'status': 200, 'content_type': 'image/vnd.microsoft.icon', 'bytes': 3802}, '/resource-tidak-ada.css': {'status': 404, 'content_type': 'text/plain; charset=utf-8', 'bytes': 24}}
+=== API base URL ===
+PASS: resolver API Live Server 5500 menuju backend 8000 dan override port khusus
+=== Login integration ===
+PASS: login POST, 401 kredensial salah, CORS Live Server 5500, session token, dan tiga role
+[
+  {
+    "email": "owner@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "owner",
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "email": "cashier@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "cashier",
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "email": "kitchen@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "kitchen",
+    "content_type": "application/json; charset=utf-8"
+  }
+]
+=== UI smoke ===
+PASS: UI smoke test desktop dan ponsel tanpa console error
+=== Live UI integration ===
+=== Live UI integration ===
+PASS: live UI/API integration, order=JL-260716-048, screenshots=20, assets={'/styles.css': (200, 'text/css; charset=utf-8'), '/app.js': (200, 'text/javascript; charset=utf-8')}, favicon=200
+=== Extended final audit ===
+PASS: 8 audit lanjutan
+01. Race condition pembatalan: stok kembali tepat satu kali
+02. CRUD menu paralel: nama duplikat tetap satu data
+03. Ekspor CSV: formula dari input pengguna dinonaktifkan
+04. Resource statis: traversal sibling-prefix ditolak 403
+05. Security header, integrity_check, dan foreign_key_check lulus
+06. Live Server assets dan CORS 5501 ke backend 8000 lulus
+07. Browser bridge: login, navigasi, responsif, dan console lulus
+08. LocalStorage rusak: dipulihkan tanpa JavaScript crash
+=== Shell syntax ===
+PASS
+=== Error log count ===
+0

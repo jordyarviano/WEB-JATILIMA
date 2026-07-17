@@ -1,0 +1,12 @@
+PASS: comprehensive audit v2.6
+01. Schema v5, backfill pembayaran/antrean, integrity, dan foreign key lulus
+02. Health check database nyata membaca, mengunci, dan menguji tulis
+03. Dine In QRIS menyimpan order, item, pembayaran, stok, antrean, notifikasi, dan audit log atomik
+04. Takeaway tunai menyimpan nominal diterima dan kembalian dengan benar
+05. Pembayaran kurang memicu rollback penuh tanpa stok atau data setengah tersimpan
+06. Idempotensi mencegah order, detail, payment, queue, stok, dan notifikasi ganda
+07. Antrean dapur persisten mengikuti status waiting sampai completed
+08. Pembatalan paralel mengembalikan stok satu kali dan menyelaraskan payment serta queue
+09. Hak akses backend tiga role dan audit trail owner lulus
+10. UI seluruh viewport, semua modul, console, network, modal, dan E2E tiga role lulus
+11. Restart aplikasi mempertahankan order, payment, queue, stok, dan integritas database

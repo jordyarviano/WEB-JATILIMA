@@ -1,0 +1,24 @@
+PASS: login POST, 401 kredensial salah, CORS Live Server 5500, session token, dan tiga role
+[
+  {
+    "email": "owner@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "owner",
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "email": "cashier@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "cashier",
+    "content_type": "application/json; charset=utf-8"
+  },
+  {
+    "email": "kitchen@jati5.local",
+    "method": "POST",
+    "status": 200,
+    "role": "kitchen",
+    "content_type": "application/json; charset=utf-8"
+  }
+]

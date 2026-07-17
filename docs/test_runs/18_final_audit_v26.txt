@@ -1,0 +1,9 @@
+PASS: 8 audit lanjutan
+01. Race condition pembatalan: stok kembali tepat satu kali
+02. CRUD menu paralel: nama duplikat tetap satu data
+03. Ekspor CSV: formula dari input pengguna dinonaktifkan
+04. Resource statis: traversal sibling-prefix ditolak 403
+05. Security header, integrity_check, dan foreign_key_check lulus
+06. Live Server assets dan CORS 5501 ke backend 8000 lulus
+07. Browser bridge: login, navigasi, responsif, dan console lulus
+08. LocalStorage rusak: dipulihkan tanpa JavaScript crash

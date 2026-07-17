@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#17251d" />
+    <title>Jati Lima OS</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+  </head>
+  <body>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+    <section id="login-screen" class="login-screen">
+      <div class="login-visual">
+        <div class="brand-mark large"><span>5</span></div>
+        <div class="visual-copy">
+          <span class="eyebrow light">Warkop Jati Lima Rasuna</span>
+          <h1>Operasional warkop,<br />lebih rapi dalam satu layar.</h1>
+          <p>
+            Pemesanan, antrean dapur, stok menu, pembayaran, dan laporan
+            penjualan yang saling terhubung.
+          </p>
+        </div>
+        <div class="visual-dashboard" aria-hidden="true">
+          <div class="mini-stat">
+            <small>Penjualan hari ini</small><strong>Rp 1,28 jt</strong
+            ><span>+12,4%</span>
+          </div>
+          <div class="mini-chart">
+            <i style="height: 34%"></i><i style="height: 52%"></i
+            ><i style="height: 42%"></i><i style="height: 78%"></i
+            ><i style="height: 66%"></i><i style="height: 92%"></i>
+          </div>
+          <div class="mini-order">
+            <b>JL-260715-014</b><span>2 item - QRIS</span><em>Diproses</em>
+          </div>
+        </div>
+        <div class="visual-footer">
+          <span>Agile Scrum increment</span><span>Backend SQLite aktif</span>
+        </div>
+      </div>
+      <div class="login-panel">
+        <form id="login-form" class="login-card">
+          <div class="mobile-brand">
+            <div class="brand-mark"><span>5</span></div>
+            <b>Jati Lima OS</b>
+          </div>
+          <span class="eyebrow">Selamat datang</span>
+          <h2>Masuk ke ruang kerja</h2>
+          <p class="muted">
+            Gunakan akun sesuai peran untuk melihat fitur yang berbeda.
+          </p>
+          <label
+            >Email<input
+              id="login-email"
+              type="email"
+              autocomplete="username"
+              required
+          /></label>
+          <label
+            >Password
+            <div class="password-wrap">
+              <input
+                id="login-password"
+                type="password"
+                autocomplete="current-password"
+                required
+              /><button
+                type="button"
+                id="toggle-password"
+                class="icon-button"
+                aria-label="Tampilkan password"
+              ></button>
+            </div>
+          </label>
+          <button id="login-button" class="button primary wide" type="submit">
+            <span>Masuk ke dashboard</span>
+          </button>
+          <div class="demo-accounts">
+            <button type="button" data-demo="owner">
+              <b>Pemilik</b><small>owner@jati5.local</small>
+            </button>
+            <button type="button" data-demo="cashier">
+              <b>Kasir</b><small>cashier@jati5.local</small>
+            </button>
+            <button type="button" data-demo="kitchen">
+              <b>Dapur</b><small>kitchen@jati5.local</small>
+            </button>
+          </div>
+          <small class="security-note"
+            >Data tersimpan di database lokal pada perangkat yang menjalankan
+            server.</small
+          >
+        </form>
+      </div>
+    </section>
+
+    <div id="app-shell" class="app-shell hidden">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><span>5</span></div>
+          <div><b>Jati Lima</b><small>Operations System</small></div>
+        </div>
+        <nav id="main-nav" class="main-nav"></nav>
+        <div class="sidebar-bottom">
+          <div id="database-status" class="system-card" data-state="checking">
+            <span class="live-dot"></span>
+            <div><b id="database-status-title">Memeriksa database</b><small id="database-status-detail">Menjalankan health check...</small></div>
+          </div>
+          <button id="logout-button" class="nav-item logout"></button>
+        </div>
+      </aside>
+      <button
+        id="sidebar-overlay"
+        class="sidebar-overlay"
+        type="button"
+        aria-label="Tutup navigasi"
+        tabindex="-1"
+      ></button>
+
+      <header class="mobile-header">
+        <button
+          id="mobile-menu-button"
+          class="icon-button"
+          type="button"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+        ></button>
+        <div class="sidebar-brand compact">
+          <div class="brand-mark"><span>5</span></div>
+          <b>Jati Lima</b>
+        </div>
+        <button
+          id="mobile-profile"
+          class="avatar"
+          type="button"
+          aria-label="Buka menu akun"
+          aria-haspopup="menu"
+          aria-expanded="false"
+        >
+          JA
+        </button>
+        <div
+          id="mobile-profile-menu"
+          class="mobile-profile-menu hidden"
+          role="menu"
+        >
+          <div class="account-summary">
+            <span class="avatar">JA</span>
+            <span>
+              <b id="mobile-profile-name">Jordy</b>
+              <small id="mobile-profile-role">Pemilik</small>
+            </span>
+          </div>
+          <small id="mobile-profile-email" class="account-email"></small>
+          <button
+            id="mobile-profile-logout"
+            type="button"
+            role="menuitem"
+          ></button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p id="page-kicker" class="page-kicker">Ringkasan operasional</p>
+            <h1 id="page-title">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <div id="live-clock" class="date-pill"></div>
+            <button
+              id="quick-order-button"
+              class="button primary compact"
+            ></button>
+            <div class="profile-wrap">
+              <button
+                id="profile-button"
+                class="profile-button"
+                type="button"
+                aria-haspopup="menu"
+                aria-expanded="false"
+              >
+                <span class="avatar">JA</span
+                ><span
+                  ><b id="profile-name">Jordy</b
+                  ><small id="profile-role">Pemilik</small></span
+                >
+              </button>
+              <div id="profile-menu" class="profile-menu hidden" role="menu">
+                <div class="profile-menu-summary">
+                  <b id="profile-menu-name">Jordy</b>
+                  <small id="profile-menu-email"></small>
+                </div>
+                <button
+                  id="profile-logout"
+                  type="button"
+                  role="menuitem"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </header>
+        <section id="page-content" class="page-content"></section>
+      </main>
+    </div>
+
+    <div id="modal-root"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+PASS: 16 kelompok pengujian
+01. Upgrade skema legacy tanpa menghapus data
+02. Migration database dan indeks idempotensi
+03. Health check dan security headers
+04. Login gagal dan sesi tanpa autentikasi
+05. Login tiga peran
+06. Kedaluwarsa sesi dan pembersihan token
+07. Hak akses owner, kasir, dan dapur
+08. CRUD menu dan validasi input
+09. Idempotensi pesanan dan pencegahan double submission
+10. Notifikasi read_at, read all, badge count, dan isolasi pengguna
+11. Pemesanan, pengurangan stok, dan transisi dapur
+12. Pembatalan pesanan dan pemulihan stok
+13. Laporan, rentang tanggal, dan ekspor CSV
+14. Proteksi traversal file dan CSP
+15. Logout dan invalidasi sesi
+16. Persistensi pesanan dan status notifikasi setelah server dimulai ulang

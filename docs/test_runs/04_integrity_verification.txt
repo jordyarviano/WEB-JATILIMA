@@ -1,0 +1,11 @@
+Python syntax:
+PASS
+JavaScript syntax:
+PASS
+SQLite integrity:
+ok
+foreign_key_violations= 0
+Draw.io and UML files:
+pages= 15
+names= 01A Use Case Konteks | 01B Use Case Detail Pemesanan | 02 Activity Pemesanan | 03 Activity Dapur | 04 Sequence Buat Pesanan | 05 Sequence Update Status | 06 Class Diagram | 07 State Machine | 08 Deployment | 01C Use Case Notifikasi | 06B Class Diagram Notifikasi | 09 Sequence Notifikasi | 02B Activity Login | 02C Activity Notifikasi | 04B Sequence Login
+png= 15 svg= 15
